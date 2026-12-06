@@ -1,42 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" role="img" aria-labelledby="title desc">
 <title id="title">Yuhao Li — adaptive world models</title>
 <desc id="desc">Core research direction: adaptive world models for efficient and reliable decision-making. Learning Allocation, Financial Risk and Control, and InformationEfficientControl provide complementary research foundations. Application connections are prospective.</desc>
-<rect width="1600" height="760" rx="24" fill="#0d1b2b"/>
+<rect width="1600" height="760" rx="24" fill="#ffffff"/>
 <g font-family="Arial, Helvetica, sans-serif">
-<text x="64" y="54" font-size="21" fill="#bbd0de" font-weight="400" text-anchor="start" letter-spacing="2">YUHAO LI  /  RESEARCH PORTFOLIO</text>
-<text x="1536" y="54" font-size="18" fill="#91aabd" font-weight="400" text-anchor="end" letter-spacing="2">CORE RESEARCH DIRECTION</text>
-<text x="800" y="113" font-size="28" fill="#bbd0de" font-weight="400" text-anchor="middle" letter-spacing="0">Adaptive and reliable intelligent systems</text>
-<text x="800" y="206" font-size="84" fill="#f0f5fa" font-weight="700" text-anchor="middle" letter-spacing="0">Adaptive World Models</text>
-<text x="800" y="260" font-size="36" fill="#bbd0de" font-weight="400" text-anchor="middle" letter-spacing="0">for Efficient and Reliable Decision-Making</text>
-<text x="800" y="311" font-size="27" fill="#7ddbcc" font-weight="400" text-anchor="middle" letter-spacing="0">Learning · Modeling · Planning · Control</text>
-<path d="M800 332 L800 353" fill="none" stroke="#34546b" stroke-width="2"/>
-<path d="M300 353 L1300 353" fill="none" stroke="#34546b" stroke-width="2"/>
-<path d="M300 353 L300 384" fill="none" stroke="#34546b" stroke-width="2"/>
-<rect x="64" y="384" width="472" height="228" rx="16" fill="#172c40" stroke="#34546b"/>
-<text x="90" y="423" font-size="20" fill="#a6c7fa" font-weight="700" text-anchor="start" letter-spacing="0">01</text>
-<text x="300" y="466" font-size="30" fill="#a6c7fa" font-weight="600" text-anchor="middle" letter-spacing="0">Adaptive learning</text>
-<text x="300" y="508" font-size="25" fill="#bbd0de" font-weight="400" text-anchor="middle" letter-spacing="0">Specialization &amp; retention</text>
-<path d="M92 531 L508 531" fill="none" stroke="#34546b" stroke-width="2"/>
-<text x="300" y="570" font-size="30" fill="#f0f5fa" font-weight="600" text-anchor="middle" letter-spacing="0">Learning Allocation</text>
-<text x="300" y="596" font-size="17" fill="#91aabd" font-weight="400" text-anchor="middle" letter-spacing="0">Completed empirical study</text>
-<path d="M800 353 L800 384" fill="none" stroke="#34546b" stroke-width="2"/>
-<rect x="564" y="384" width="472" height="228" rx="16" fill="#172c40" stroke="#34546b"/>
-<text x="590" y="423" font-size="20" fill="#7ddbcc" font-weight="700" text-anchor="start" letter-spacing="0">02</text>
-<text x="800" y="466" font-size="30" fill="#7ddbcc" font-weight="600" text-anchor="middle" letter-spacing="0">Decision-aware modeling</text>
-<text x="800" y="508" font-size="25" fill="#bbd0de" font-weight="400" text-anchor="middle" letter-spacing="0">Prediction &amp; decision quality</text>
-<path d="M592 531 L1008 531" fill="none" stroke="#34546b" stroke-width="2"/>
-<text x="800" y="570" font-size="30" fill="#f0f5fa" font-weight="600" text-anchor="middle" letter-spacing="0">Financial Risk and Control</text>
-<text x="800" y="596" font-size="17" fill="#91aabd" font-weight="400" text-anchor="middle" letter-spacing="0">Completed empirical study</text>
-<path d="M1300 353 L1300 384" fill="none" stroke="#34546b" stroke-width="2"/>
-<rect x="1064" y="384" width="472" height="228" rx="16" fill="#172c40" stroke="#34546b"/>
-<text x="1090" y="423" font-size="20" fill="#e6bf75" font-weight="700" text-anchor="start" letter-spacing="0">03</text>
-<text x="1300" y="466" font-size="30" fill="#e6bf75" font-weight="600" text-anchor="middle" letter-spacing="0">Planning &amp; control</text>
-<text x="1300" y="508" font-size="25" fill="#bbd0de" font-weight="400" text-anchor="middle" letter-spacing="0">Long-horizon reliability</text>
-<path d="M1092 531 L1508 531" fill="none" stroke="#34546b" stroke-width="2"/>
-<text x="1300" y="570" font-size="28" fill="#f0f5fa" font-weight="600" text-anchor="middle" letter-spacing="0">InformationEfficientControl</text>
-<text x="1300" y="596" font-size="17" fill="#91aabd" font-weight="400" text-anchor="middle" letter-spacing="0">Private research repository</text>
-<text x="800" y="648" font-size="22" fill="#91aabd" font-weight="400" text-anchor="middle" letter-spacing="0">Three complementary studies · Foundations for future work</text>
-<path d="M64 676 L1536 676" fill="none" stroke="#34546b" stroke-width="2"/>
-<text x="800" y="708" font-size="17" fill="#91aabd" font-weight="400" text-anchor="middle" letter-spacing="2">POTENTIAL CONNECTIONS</text>
-<text x="800" y="742" font-size="25" fill="#bbd0de" font-weight="400" text-anchor="middle" letter-spacing="0">Physical AI · Autonomous Agents · Foundation Models · Quantitative Finance</text>
+<text x="64" y="54" font-size="21" fill="#3e566e" font-weight="400" text-anchor="start" letter-spacing="2">YUHAO LI  /  RESEARCH PORTFOLIO</text>
+<text x="1536" y="54" font-size="18" fill="#5d7185" font-weight="400" text-anchor="end" letter-spacing="2">CORE RESEARCH DIRECTION</text>
+<text x="800" y="113" font-size="28" fill="#3e566e" font-weight="400" text-anchor="middle" letter-spacing="0">Adaptive and reliable intelligent systems</text>
+<text x="800" y="206" font-size="84" fill="#142b43" font-weight="700" text-anchor="middle" letter-spacing="0">Adaptive World Models</text>
+<text x="800" y="260" font-size="36" fill="#3e566e" font-weight="400" text-anchor="middle" letter-spacing="0">for Efficient and Reliable Decision-Making</text>
+<text x="800" y="311" font-size="27" fill="#087c72" font-weight="400" text-anchor="middle" letter-spacing="0">Learning · Modeling · Planning · Control</text>
+<path d="M800 332 L800 353" fill="none" stroke="#c8d5e3" stroke-width="2"/>
+<path d="M300 353 L1300 353" fill="none" stroke="#c8d5e3" stroke-width="2"/>
+<path d="M300 353 L300 384" fill="none" stroke="#c8d5e3" stroke-width="2"/>
+<rect x="64" y="384" width="472" height="228" rx="16" fill="#f5f8fc" stroke="#c8d5e3"/>
+<text x="90" y="423" font-size="20" fill="#285fa3" font-weight="700" text-anchor="start" letter-spacing="0">01</text>
+<text x="300" y="466" font-size="30" fill="#285fa3" font-weight="600" text-anchor="middle" letter-spacing="0">Adaptive learning</text>
+<text x="300" y="508" font-size="25" fill="#3e566e" font-weight="400" text-anchor="middle" letter-spacing="0">Specialization &amp; retention</text>
+<path d="M92 531 L508 531" fill="none" stroke="#c8d5e3" stroke-width="2"/>
+<text x="300" y="570" font-size="30" fill="#142b43" font-weight="600" text-anchor="middle" letter-spacing="0">Learning Allocation</text>
+<text x="300" y="596" font-size="17" fill="#5d7185" font-weight="400" text-anchor="middle" letter-spacing="0">Completed empirical study</text>
+<path d="M800 353 L800 384" fill="none" stroke="#c8d5e3" stroke-width="2"/>
+<rect x="564" y="384" width="472" height="228" rx="16" fill="#f5f8fc" stroke="#c8d5e3"/>
+<text x="590" y="423" font-size="20" fill="#087c72" font-weight="700" text-anchor="start" letter-spacing="0">02</text>
+<text x="800" y="466" font-size="30" fill="#087c72" font-weight="600" text-anchor="middle" letter-spacing="0">Decision-aware modeling</text>
+<text x="800" y="508" font-size="25" fill="#3e566e" font-weight="400" text-anchor="middle" letter-spacing="0">Prediction &amp; decision quality</text>
+<path d="M592 531 L1008 531" fill="none" stroke="#c8d5e3" stroke-width="2"/>
+<text x="800" y="570" font-size="30" fill="#142b43" font-weight="600" text-anchor="middle" letter-spacing="0">Financial Risk and Control</text>
+<text x="800" y="596" font-size="17" fill="#5d7185" font-weight="400" text-anchor="middle" letter-spacing="0">Completed empirical study</text>
+<path d="M1300 353 L1300 384" fill="none" stroke="#c8d5e3" stroke-width="2"/>
+<rect x="1064" y="384" width="472" height="228" rx="16" fill="#f5f8fc" stroke="#c8d5e3"/>
+<text x="1090" y="423" font-size="20" fill="#956313" font-weight="700" text-anchor="start" letter-spacing="0">03</text>
+<text x="1300" y="466" font-size="30" fill="#956313" font-weight="600" text-anchor="middle" letter-spacing="0">Planning &amp; control</text>
+<text x="1300" y="508" font-size="25" fill="#3e566e" font-weight="400" text-anchor="middle" letter-spacing="0">Long-horizon reliability</text>
+<path d="M1092 531 L1508 531" fill="none" stroke="#c8d5e3" stroke-width="2"/>
+<text x="1300" y="570" font-size="28" fill="#142b43" font-weight="600" text-anchor="middle" letter-spacing="0">InformationEfficientControl</text>
+<text x="1300" y="596" font-size="17" fill="#5d7185" font-weight="400" text-anchor="middle" letter-spacing="0">Private research repository</text>
+<text x="800" y="648" font-size="22" fill="#5d7185" font-weight="400" text-anchor="middle" letter-spacing="0">Three complementary studies · Foundations for future work</text>
+<path d="M64 676 L1536 676" fill="none" stroke="#c8d5e3" stroke-width="2"/>
+<text x="800" y="708" font-size="17" fill="#5d7185" font-weight="400" text-anchor="middle" letter-spacing="2">POTENTIAL CONNECTIONS</text>
+<text x="800" y="742" font-size="25" fill="#3e566e" font-weight="400" text-anchor="middle" letter-spacing="0">Physical AI · Autonomous Agents · Foundation Models · Quantitative Finance</text>
 </g></svg>
