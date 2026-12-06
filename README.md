@@ -41,7 +41,7 @@ A completed empirical study connecting shared risk forecasts, specialist correct
 
 [Project page](https://howardliyh.github.io/financial-risk-control/) · [Technical report](https://github.com/HowardLiYH/financial-risk-control/blob/main/docs/v2/paper_completion/paper.pdf) · [Full tutorial](https://howardliyh.github.io/financial-risk-control/tutorial/)
 
-### 03 · InformationEfficientControl
+### 03 · [InformationEfficientControl](https://github.com/HowardLiYH/InformationEfficientControl)
 
 **Does a short-horizon plan preserve the ability to complete the task?**
 
@@ -51,7 +51,7 @@ A focused empirical investigation of latent world models and model-based plannin
 
 *World models · Latent dynamics · Model-based planning · Long-horizon control*
 
-[Private repository — access required](https://github.com/HowardLiYH/InformationEfficientControl). A high-level description is provided here; the full research materials are not publicly accessible.
+[Research package](https://github.com/HowardLiYH/InformationEfficientControl/tree/main/research/FinalStudy) · [Technical report](https://github.com/HowardLiYH/InformationEfficientControl/blob/main/research/FinalStudy/paper.pdf) · [Study guide](https://github.com/HowardLiYH/InformationEfficientControl/blob/main/research/FinalStudy/INTERVIEW_STUDY_GUIDE.md)
 
 ## Toward control-oriented world models
 
