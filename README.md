@@ -1,51 +1,69 @@
-# Hi there, I'm Howard Li 👋
+# Yuhao (Howard) Li
 
-<!-- <div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-</div> -->
+**Applied Mathematics · Machine Learning · Sequential Decision-Making**
 
-<div align="center">
-  <img src="assets/banner.jpeg" alt="One principle, three substrates — a tree with three branches: circuitry & weights (GAUSE), market & candlesticks (RISP), memory & documents (NicheMem), rooted in a glowing core: structure, not reward" width="100%" />
-</div>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/research-direction-mobile.svg">
+  <img src="assets/research-direction.svg" width="100%" alt="Research direction: adaptive world models for efficient and reliable decision-making. Three complementary studies: Learning Allocation in adaptive learning; Financial Risk and Control in decision-aware modeling; and InformationEfficientControl in planning and control.">
+</picture>
 
-I am a Master's student at **UPenn** (Applied Math & Computational Science) and a graduate of **Bowdoin College** (Math & Economics), originally from Shanghai, China.
+I am a master's student in **Applied Mathematics and Computational Science at the University of Pennsylvania**, with an undergraduate background in **Mathematics and Economics at Bowdoin College**.
 
----
+My research direction is **adaptive world models for efficient and reliable decision-making**. I am interested in the information that learned representations and dynamics must preserve to support planning and control under uncertainty and limited computation.
 
-### 🔭 Research Vision: The Post-Scaling Era
+**What should intelligent systems learn, preserve and compute to make reliable decisions over long horizons?**
 
-**"The next gains won't come from bigger monoliths, but from populations of specialists — and from deciding who is allowed to keep knowing things when the world moves on."**
+The three studies below address complementary parts of this question. They provide empirical foundations for my future work on control-oriented world models.
 
-I operationalize ecological dynamics (competitive exclusion, niche partitioning) to build learner populations that self-organize, retain dormant expertise that reward-chasing systems provably destroy, and stay calibrated to environments that return changed.
+## Selected research
 
----
+### 01 · [Learning Allocation](https://github.com/HowardLiYH/learning-allocation)
 
-### 🧪 Current Research
-**Emergent specialization and memory in learner populations under non-stationarity**
+**When does available model capacity become useful, retained capability?**
 
-One principle — *what survives a bounded budget must be decided by structure, not by the reward/usage stream* — instantiated across three substrates:
+A completed empirical study of resource-constrained modular continual learning, examining sparse activation, learning allocation, shared computation, reuse and retention.
 
-* **[GAUSE](https://github.com/HowardLiYH/GAUSE)** *(weight space — learner populations)* — competitive exclusion as a coordination-free assignment mechanism. Central finding: retention of dormant-regime knowledge tracks a single property — **reward-independence of capacity assignment**. Reward-driven allocators (capacity-bounded monoliths, learned MoE routers) are structurally blind to dormant tasks; emergent competition reaches the protective assignment with no gate, no schedule, no diversity objective — matching a hand-designed oracle it was never shown.
+**Key insight:** stored capacity and actual learning can diverge. In the CLEAR recurrence study, all 48 fine-grained C trajectories updated only two of four modules. The broader investigation found useful effects in some settings, without establishing a reliably superior algorithm.
 
-* **[RISP](https://github.com/HowardLiYH/RISP)** *(decision space — trading strategy pools)* — the financial successor: decision-focused (predict-then-optimize) strategy pools. Decomposes market non-stationarity into two independently-owned failure modes — **between-regime forgetting** (fixed by allocation) and **within-regime drift** (fixed by an episode-invariance objective) — with a measured *super-additive* interaction: neither fix works without the other. Ships its honest audits: a pre-registered real-data gate that returned null (shipped, not buried) and the measured boundary where the mechanism inverts.
+*MoE · Continual learning · Learning allocation · Retention*
 
-* **[NicheMem](https://github.com/HowardLiYH/NicheMem)** *(context space — long-horizon agent memory)* — the same principle transported to agent memory: usage-driven policies (LRU paging, usage-weighted compression, learned utility) erase dormant-family skills *as a class* — what the score measures is irrelevant; that it is a function of the usage stream is decisive. Competitive memory ownership retains dormant runbooks exactly, recovering 97% of a privileged oracle with no labels, quotas, or trained router. Mechanism-level evidence today; the LLM tier is pre-registered (10 predictions, 4 refuted and reported).
+[Project page](https://howardliyh.github.io/learning-allocation/) · [Technical report](https://github.com/HowardLiYH/learning-allocation/blob/main/paper/learning-allocation/output/pdf/learning-allocation-paper.pdf) · [Full tutorial](https://howardliyh.github.io/learning-allocation/tutorial/)
 
-### ⬇️ Next
-* **NicheMem's LLM tier** — the decisive gate experiment its pre-registration commits to: capacity becomes context and memory, dormancy becomes stale expertise. The mechanism is validated; the substrate is the open question.
-* **RISP's equities flagship** — CRSP S&P 500 constituents, 7 crisis episodes, structure gate pre-registered.
+### 02 · [Financial Risk and Control](https://github.com/HowardLiYH/financial-risk-control)
 
-**Key Results:**
-* 🚀 **Efficiency:** matches hand-built oracles without being shown them (GAUSE; RISP, p = 0.72; NicheMem, 97%) — all on laptop CPUs.
-* 🧠 **Emergence:** specialization and ownership arise from local competition, never central design.
-* 🔍 **Honesty:** every project pre-registers its predictions and ships its refutations — across the three repos, seven pre-registered predictions were refuted and reported as findings.
+**When does a better prediction lead to a better decision?**
 
+A completed empirical study connecting shared risk forecasts, specialist corrections and contextual routing to portfolio covariance, constrained risk sizing and simulated execution.
 
-**Key Notes:**
-* ❓ **"Where does GAUSE most directly plug in?"** A large MoE model whose rarely-triggered experts get overwritten because they emit no routing signal — GAUSE predicts the gate forgets them and competition-based ownership retains them.
+**Key insight:** forecast and decision rankings can differ. Learned routing had the lowest marginal forecast point loss in the final comparison, while pooled HAR had the lowest basket forecast and risk-target losses. The incremental decision benefit of learned routing remained statistically inconclusive.
 
----
+*Financial machine learning · Time series · Constrained optimization · Decision evaluation*
 
-### 📫 Connect with Me
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/howarrd_li)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/howard-l-a5359b140/)
+[Project page](https://howardliyh.github.io/financial-risk-control/) · [Technical report](https://github.com/HowardLiYH/financial-risk-control/blob/main/docs/v2/paper_completion/paper.pdf) · [Full tutorial](https://howardliyh.github.io/financial-risk-control/tutorial/)
+
+### 03 · InformationEfficientControl
+
+**Does a short-horizon plan preserve the ability to complete the task?**
+
+A focused empirical investigation of latent world models and model-based planning for physical tasks. It examines how candidate selection and executed actions affect task completion under repeated replanning and a specified continuation controller.
+
+**Connection to my research direction:** this project makes the control question explicit—what must a learned model preserve so that predicted progress supports useful future actions? The focused study is complete; the proposed continuation selector's average benefit remains inconclusive.
+
+*World models · Latent dynamics · Model-based planning · Long-horizon control*
+
+[Private repository — access required](https://github.com/HowardLiYH/InformationEfficientControl). A high-level description is provided here; the full research materials are not publicly accessible.
+
+## Toward control-oriented world models
+
+Building on these studies, I aim to investigate:
+
+- **Control-relevant representations:** preserve information needed to distinguish useful actions and future task completion.
+- **Action-conditioned dynamics:** combine learned models with physical consistency and stable long-horizon prediction.
+- **Adaptive computation:** allocate learning, memory and planning effort under explicit resource budgets.
+- **Reliable closed-loop decisions:** connect uncertainty estimates to planning, robustness and feedback control.
+
+These are prospective research aims. Potential connections include physical AI, autonomous agents, foundation models and quantitative finance.
+
+I value mathematical clarity, strong baselines, reproducible evidence, and transparent reporting of positive, negative and inconclusive results. The linked reports describe completed investigations; they are not presented here as peer-reviewed publications or deployment-ready systems.
+
+[LinkedIn](https://www.linkedin.com/in/howard-l-a5359b140/) · [X / Twitter](https://twitter.com/howarrd_li)
