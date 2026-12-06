@@ -51,7 +51,7 @@ A focused empirical investigation of latent world models and model-based plannin
 
 *World models · Latent dynamics · Model-based planning · Long-horizon control*
 
-[Research package](https://github.com/HowardLiYH/InformationEfficientControl/tree/main/research/FinalStudy) · [Technical report](https://github.com/HowardLiYH/InformationEfficientControl/blob/main/research/FinalStudy/paper.pdf) · [Study guide](https://github.com/HowardLiYH/InformationEfficientControl/blob/main/research/FinalStudy/INTERVIEW_STUDY_GUIDE.md)
+[Project page](https://howardliyh.github.io/InformationEfficientControl/) · [Technical report](https://github.com/HowardLiYH/InformationEfficientControl/blob/main/research/FinalStudy/paper.pdf) · [Full tutorial](https://howardliyh.github.io/InformationEfficientControl/tutorial/)
 
 ## Toward control-oriented world models
 
